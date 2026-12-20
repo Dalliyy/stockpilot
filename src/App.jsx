@@ -4,8 +4,9 @@ import { Activity, AlertTriangle, ArrowDownToLine, ArrowUpFromLine, Boxes, Layou
 import { Area, AreaChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import "./styles.css";
 
-const url = import.meta.env.VITE_SUPABASE_URL;
-const key = import.meta.env.VITE_SUPABASE_ANON_KEY;
+// Public Supabase client configuration. Publishable keys are intended for browser use.
+const url = import.meta.env.VITE_SUPABASE_URL || "https://pzdbktttmqicfkdrlorw.supabase.co";
+const key = import.meta.env.VITE_SUPABASE_ANON_KEY || "sb_publishable_j52e1UKnf2Kj9U8w7k0meA_M7iUwPjG";
 const db = url && key ? createClient(url, key) : null;
 const money = n => new Intl.NumberFormat("fr-FR",{style:"currency",currency:"EUR"}).format(Number(n||0));
 
