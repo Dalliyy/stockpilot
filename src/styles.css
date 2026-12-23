@@ -87,3 +87,9 @@ input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px #907dff22}
  .toolbar-actions{display:grid;grid-template-columns:1fr 1fr;width:100%}
  .toolbar-actions button{justify-content:center;min-height:42px;font-size:11px;padding:8px}
 }
+
+.payment-setup{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px;margin:18px 0;border:1px solid #30364a;border-radius:14px;background:linear-gradient(120deg,#1b2030,#151b26)}
+.payment-setup h3{margin:6px 0;font:600 16px 'Space Grotesk'}
+.payment-setup p{margin:0;color:#8f9aab;font-size:12px;line-height:1.6}
+.status-pill{display:inline-flex;align-items:center;white-space:nowrap;padding:8px 11px;border:1px solid #51477c;border-radius:999px;color:#c5b8ff;background:#28233e;font-size:11px}
+@media(max-width:700px){.sidebar{grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;padding:7px 5px calc(7px + env(safe-area-inset-bottom))}.main{padding-bottom:calc(145px + env(safe-area-inset-bottom))}.payment-setup{align-items:flex-start;flex-direction:column;padding:14px}.status-pill{white-space:normal}}
