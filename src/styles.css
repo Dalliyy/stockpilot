@@ -65,3 +65,25 @@ input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px #907dff22}
 }
 @media(min-width:701px) and (max-width:1050px){.sidebar{width:210px}.main{margin-left:210px;padding:28px 24px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+.insight-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:-2px 0 16px}
+.insight-card{display:flex;align-items:center;gap:14px;padding:17px 19px;border:1px solid #292f43;border-radius:14px;background:linear-gradient(120deg,#191d2c,#151b26)}
+.insight-icon{width:39px;height:39px;flex:none;border-radius:12px;display:grid;place-items:center;background:#292542;color:#b5a5ff}
+.insight-card small,.insight-card p,.quick-actions small{display:block;color:#8f9aab;font-size:11px}
+.insight-card strong{display:block;font:600 22px 'Space Grotesk';margin:4px 0}
+.insight-card p{margin:0}
+.quick-actions{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 18px;margin-bottom:16px;border:1px solid #252e3d;border-radius:13px;background:#121923}
+.quick-actions>div:first-child b{display:block;font:600 14px 'Space Grotesk';margin-bottom:4px}
+.quick-buttons,.toolbar-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.quick-buttons .secondary,.toolbar-actions .secondary{font-size:12px;padding:9px 12px}
+.toolbar-actions{justify-content:flex-end}
+@media(max-width:700px){
+ .insight-grid{grid-template-columns:1fr;gap:9px}
+ .insight-card{padding:14px}
+ .insight-card strong{font-size:20px}
+ .quick-actions{align-items:stretch;flex-direction:column;gap:12px;padding:14px}
+ .quick-buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .quick-buttons .secondary{justify-content:center;padding:10px 4px;font-size:10px;gap:5px}
+ .toolbar-actions{display:grid;grid-template-columns:1fr 1fr;width:100%}
+ .toolbar-actions button{justify-content:center;min-height:42px;font-size:11px;padding:8px}
+}
